@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe8bc9eff30f65b4cba26a006fb8fd9b, type: 3}
+  m_Name: NormalHurtBuff
+  m_EditorClassIdentifier: 
+  skillName: "\u7FBD\u5316"
+  attackBuffTemplate: {fileID: 11400000, guid: 57e5d5de05209f64b8b450d3f727c27b, type: 2}
+  defenceBuffTemplate: {fileID: 11400000, guid: f731ea68bf9b66d43adf7d936d23e939,
+    type: 2}

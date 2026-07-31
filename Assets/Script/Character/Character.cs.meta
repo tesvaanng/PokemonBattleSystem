@@ -1,0 +1,24 @@
+fileFormatVersion: 2
+guid: 3a0908c52722e0d4c82cbf33d7140f22
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - ChracterDeadEventSO: {fileID: 11400000, guid: 69ea00f9eb78ee64a85b99ea214bfe65,
+      type: 2}
+  - NextCharacterEvent: {fileID: 11400000, guid: b2f0ae9bf6433444dbaa8b672e1e17a4,
+      type: 2}
+  - NextRoundEvent: {fileID: 11400000, guid: 9d2471d877d6a2f49bf990bf3bc87bc7, type: 2}
+  - targetCharacterSO: {fileID: 11400000, guid: 4a81cca5187f93749960f6d11f80380d,
+      type: 2}
+  - templatePassiveSkill: {instanceID: 0}
+  - templateActiveSkill1: {instanceID: 0}
+  - templateActiveSkill2: {instanceID: 0}
+  - PassiveSkill: {instanceID: 0}
+  - ActiveSkill1: {instanceID: 0}
+  - ActiveSkill2: {instanceID: 0}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

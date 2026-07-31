@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f281588e7b41ed245897506a3d1c6494, type: 3}
+  m_Name: Blood Attack
+  m_EditorClassIdentifier: 
+  skillName: "\u846C\u5929\u5730"
+  damageMultiplier: 1.5
+  CharacterDeadEventSO: {fileID: 11400000, guid: 69ea00f9eb78ee64a85b99ea214bfe65,
+    type: 2}
+  character: {fileID: 0}

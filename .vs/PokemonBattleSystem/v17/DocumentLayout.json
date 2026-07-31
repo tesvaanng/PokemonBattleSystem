@@ -1,0 +1,747 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "W:\\unity\\unity project\\PokemonBattleSystem\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D27F7872-1545-1858-2DA5-037B358BF2D4}|Assembly-CSharp.csproj|W:\\unity\\unity project\\PokemonBattleSystem\\assets\\script\\skilllist\\passiveskill\\damageresistance.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D27F7872-1545-1858-2DA5-037B358BF2D4}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\skilllist\\passiveskill\\damageresistance.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D27F7872-1545-1858-2DA5-037B358BF2D4}|Assembly-CSharp.csproj|W:\\unity\\unity project\\PokemonBattleSystem\\assets\\script\\tools\\battlemessagetext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D27F7872-1545-1858-2DA5-037B358BF2D4}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\tools\\battlemessagetext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D27F7872-1545-1858-2DA5-037B358BF2D4}|Assembly-CSharp.csproj|W:\\unity\\unity project\\PokemonBattleSystem\\assets\\script\\skilllist\\activeskill\\normalattack.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D27F7872-1545-1858-2DA5-037B358BF2D4}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\skilllist\\activeskill\\normalattack.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D27F7872-1545-1858-2DA5-037B358BF2D4}|Assembly-CSharp.csproj|W:\\unity\\unity project\\PokemonBattleSystem\\assets\\script\\skilllist\\activeskill\\strikebackattack.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D27F7872-1545-1858-2DA5-037B358BF2D4}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\skilllist\\activeskill\\strikebackattack.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D27F7872-1545-1858-2DA5-037B358BF2D4}|Assembly-CSharp.csproj|W:\\unity\\unity project\\PokemonBattleSystem\\assets\\script\\ui\\signarrowmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D27F7872-1545-1858-2DA5-037B358BF2D4}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\ui\\signarrowmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D27F7872-1545-1858-2DA5-037B358BF2D4}|Assembly-CSharp.csproj|W:\\unity\\unity project\\PokemonBattleSystem\\assets\\script\\scriptable object\\dataso\\characterso.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D27F7872-1545-1858-2DA5-037B358BF2D4}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\scriptable object\\dataso\\characterso.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D27F7872-1545-1858-2DA5-037B358BF2D4}|Assembly-CSharp.csproj|W:\\unity\\unity project\\PokemonBattleSystem\\assets\\script\\tools\\enums.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D27F7872-1545-1858-2DA5-037B358BF2D4}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\tools\\enums.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D27F7872-1545-1858-2DA5-037B358BF2D4}|Assembly-CSharp.csproj|W:\\unity\\unity project\\PokemonBattleSystem\\assets\\script\\skilllist\\baseactiveskillso.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D27F7872-1545-1858-2DA5-037B358BF2D4}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\skilllist\\baseactiveskillso.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D27F7872-1545-1858-2DA5-037B358BF2D4}|Assembly-CSharp.csproj|W:\\unity\\unity project\\PokemonBattleSystem\\assets\\script\\character\\character.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D27F7872-1545-1858-2DA5-037B358BF2D4}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\character\\character.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D27F7872-1545-1858-2DA5-037B358BF2D4}|Assembly-CSharp.csproj|W:\\unity\\unity project\\PokemonBattleSystem\\assets\\script\\skilllist\\passiveskill\\strikeback.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D27F7872-1545-1858-2DA5-037B358BF2D4}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\skilllist\\passiveskill\\strikeback.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D27F7872-1545-1858-2DA5-037B358BF2D4}|Assembly-CSharp.csproj|W:\\unity\\unity project\\PokemonBattleSystem\\assets\\script\\skilllist\\activeskill\\firstattackandcleardebuff.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D27F7872-1545-1858-2DA5-037B358BF2D4}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\skilllist\\activeskill\\firstattackandcleardebuff.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D27F7872-1545-1858-2DA5-037B358BF2D4}|Assembly-CSharp.csproj|W:\\unity\\unity project\\PokemonBattleSystem\\assets\\script\\ui\\scrollbattlelogtext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D27F7872-1545-1858-2DA5-037B358BF2D4}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\ui\\scrollbattlelogtext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D27F7872-1545-1858-2DA5-037B358BF2D4}|Assembly-CSharp.csproj|W:\\unity\\unity project\\PokemonBattleSystem\\assets\\script\\manager\\battleuimanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D27F7872-1545-1858-2DA5-037B358BF2D4}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\manager\\battleuimanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D27F7872-1545-1858-2DA5-037B358BF2D4}|Assembly-CSharp.csproj|W:\\unity\\unity project\\PokemonBattleSystem\\assets\\script\\manager\\battlemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D27F7872-1545-1858-2DA5-037B358BF2D4}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\manager\\battlemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D27F7872-1545-1858-2DA5-037B358BF2D4}|Assembly-CSharp.csproj|W:\\unity\\unity project\\PokemonBattleSystem\\assets\\script\\effect\\baseeffectso.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D27F7872-1545-1858-2DA5-037B358BF2D4}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\effect\\baseeffectso.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D27F7872-1545-1858-2DA5-037B358BF2D4}|Assembly-CSharp.csproj|W:\\unity\\unity project\\PokemonBattleSystem\\Assets\\Script\\SkillList\\BasePassiveSkillSO.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D27F7872-1545-1858-2DA5-037B358BF2D4}|Assembly-CSharp.csproj|solutionrelative:Assets\\Script\\SkillList\\BasePassiveSkillSO.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D27F7872-1545-1858-2DA5-037B358BF2D4}|Assembly-CSharp.csproj|W:\\unity\\unity project\\PokemonBattleSystem\\assets\\script\\skilllist\\activeskill\\storedamageandstrikeback.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D27F7872-1545-1858-2DA5-037B358BF2D4}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\skilllist\\activeskill\\storedamageandstrikeback.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D27F7872-1545-1858-2DA5-037B358BF2D4}|Assembly-CSharp.csproj|W:\\unity\\unity project\\PokemonBattleSystem\\assets\\script\\ui\\local text\\settextlocales.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D27F7872-1545-1858-2DA5-037B358BF2D4}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\ui\\local text\\settextlocales.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D27F7872-1545-1858-2DA5-037B358BF2D4}|Assembly-CSharp.csproj|W:\\unity\\unity project\\PokemonBattleSystem\\assets\\script\\ui\\playeruibutton.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D27F7872-1545-1858-2DA5-037B358BF2D4}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\ui\\playeruibutton.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D27F7872-1545-1858-2DA5-037B358BF2D4}|Assembly-CSharp.csproj|W:\\unity\\unity project\\PokemonBattleSystem\\assets\\script\\ui\\eventtextui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D27F7872-1545-1858-2DA5-037B358BF2D4}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\ui\\eventtextui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D27F7872-1545-1858-2DA5-037B358BF2D4}|Assembly-CSharp.csproj|W:\\unity\\unity project\\PokemonBattleSystem\\assets\\script\\manager\\effectuimanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D27F7872-1545-1858-2DA5-037B358BF2D4}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\manager\\effectuimanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D27F7872-1545-1858-2DA5-037B358BF2D4}|Assembly-CSharp.csproj|W:\\unity\\unity project\\PokemonBattleSystem\\assets\\script\\ui\\characterstatebar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D27F7872-1545-1858-2DA5-037B358BF2D4}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\ui\\characterstatebar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D27F7872-1545-1858-2DA5-037B358BF2D4}|Assembly-CSharp.csproj|W:\\unity\\unity project\\PokemonBattleSystem\\assets\\script\\manager\\gamemenuuimanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D27F7872-1545-1858-2DA5-037B358BF2D4}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\manager\\gamemenuuimanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D27F7872-1545-1858-2DA5-037B358BF2D4}|Assembly-CSharp.csproj|W:\\unity\\unity project\\PokemonBattleSystem\\assets\\script\\skilllist\\passiveskill\\bloodburn.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D27F7872-1545-1858-2DA5-037B358BF2D4}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\skilllist\\passiveskill\\bloodburn.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D27F7872-1545-1858-2DA5-037B358BF2D4}|Assembly-CSharp.csproj|W:\\unity\\unity project\\PokemonBattleSystem\\assets\\script\\skilllist\\activeskill\\attackandbuffandheal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D27F7872-1545-1858-2DA5-037B358BF2D4}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\skilllist\\activeskill\\attackandbuffandheal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D27F7872-1545-1858-2DA5-037B358BF2D4}|Assembly-CSharp.csproj|W:\\unity\\unity project\\PokemonBattleSystem\\assets\\script\\manager\\gameprocessmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D27F7872-1545-1858-2DA5-037B358BF2D4}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\manager\\gameprocessmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D27F7872-1545-1858-2DA5-037B358BF2D4}|Assembly-CSharp.csproj|W:\\unity\\unity project\\PokemonBattleSystem\\assets\\script\\manager\\charselectdropdownmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D27F7872-1545-1858-2DA5-037B358BF2D4}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\manager\\charselectdropdownmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D27F7872-1545-1858-2DA5-037B358BF2D4}|Assembly-CSharp.csproj|W:\\unity\\unity project\\PokemonBattleSystem\\assets\\script\\character\\skillselect.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D27F7872-1545-1858-2DA5-037B358BF2D4}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\character\\skillselect.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D27F7872-1545-1858-2DA5-037B358BF2D4}|Assembly-CSharp.csproj|W:\\unity\\unity project\\PokemonBattleSystem\\assets\\script\\manager\\setupmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D27F7872-1545-1858-2DA5-037B358BF2D4}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\manager\\setupmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D27F7872-1545-1858-2DA5-037B358BF2D4}|Assembly-CSharp.csproj|W:\\unity\\unity project\\PokemonBattleSystem\\assets\\script\\scriptable object\\eventso\\charactereventso.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D27F7872-1545-1858-2DA5-037B358BF2D4}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\scriptable object\\eventso\\charactereventso.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D27F7872-1545-1858-2DA5-037B358BF2D4}|Assembly-CSharp.csproj|W:\\unity\\unity project\\PokemonBattleSystem\\assets\\script\\scriptable object\\eventso\\voideventso.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D27F7872-1545-1858-2DA5-037B358BF2D4}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\scriptable object\\eventso\\voideventso.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D27F7872-1545-1858-2DA5-037B358BF2D4}|Assembly-CSharp.csproj|W:\\unity\\unity project\\PokemonBattleSystem\\assets\\script\\tools\\ipass.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D27F7872-1545-1858-2DA5-037B358BF2D4}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\tools\\ipass.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D27F7872-1545-1858-2DA5-037B358BF2D4}|Assembly-CSharp.csproj|W:\\unity\\unity project\\PokemonBattleSystem\\assets\\script\\scriptable object\\emptycharactertempleteso.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D27F7872-1545-1858-2DA5-037B358BF2D4}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\scriptable object\\emptycharactertempleteso.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D27F7872-1545-1858-2DA5-037B358BF2D4}|Assembly-CSharp.csproj|W:\\unity\\unity project\\PokemonBattleSystem\\assets\\script\\scriptable object\\characterregistrylist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D27F7872-1545-1858-2DA5-037B358BF2D4}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\scriptable object\\characterregistrylist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D27F7872-1545-1858-2DA5-037B358BF2D4}|Assembly-CSharp.csproj|W:\\unity\\unity project\\PokemonBattleSystem\\assets\\script\\skilllist\\passiveskill\\skillstunorshield.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D27F7872-1545-1858-2DA5-037B358BF2D4}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\skilllist\\passiveskill\\skillstunorshield.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D27F7872-1545-1858-2DA5-037B358BF2D4}|Assembly-CSharp.csproj|W:\\unity\\unity project\\PokemonBattleSystem\\assets\\script\\effect\\skilleffect\\chargingeffectso.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D27F7872-1545-1858-2DA5-037B358BF2D4}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\effect\\skilleffect\\chargingeffectso.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D27F7872-1545-1858-2DA5-037B358BF2D4}|Assembly-CSharp.csproj|W:\\unity\\unity project\\PokemonBattleSystem\\assets\\script\\skilllist\\activeskill\\bloodattack.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D27F7872-1545-1858-2DA5-037B358BF2D4}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\skilllist\\activeskill\\bloodattack.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D27F7872-1545-1858-2DA5-037B358BF2D4}|Assembly-CSharp.csproj|W:\\unity\\unity project\\PokemonBattleSystem\\assets\\script\\skilllist\\passiveskill\\normalhurtbuff.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D27F7872-1545-1858-2DA5-037B358BF2D4}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\skilllist\\passiveskill\\normalhurtbuff.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D27F7872-1545-1858-2DA5-037B358BF2D4}|Assembly-CSharp.csproj|W:\\unity\\unity project\\PokemonBattleSystem\\assets\\script\\effect\\debuff\\stundebuffso.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D27F7872-1545-1858-2DA5-037B358BF2D4}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\effect\\debuff\\stundebuffso.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D27F7872-1545-1858-2DA5-037B358BF2D4}|Assembly-CSharp.csproj|W:\\unity\\unity project\\PokemonBattleSystem\\assets\\script\\ui\\effecticonui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D27F7872-1545-1858-2DA5-037B358BF2D4}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\ui\\effecticonui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D27F7872-1545-1858-2DA5-037B358BF2D4}|Assembly-CSharp.csproj|W:\\unity\\unity project\\PokemonBattleSystem\\assets\\script\\effect\\buff\\defensebuffso.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D27F7872-1545-1858-2DA5-037B358BF2D4}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\effect\\buff\\defensebuffso.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D27F7872-1545-1858-2DA5-037B358BF2D4}|Assembly-CSharp.csproj|W:\\unity\\unity project\\PokemonBattleSystem\\assets\\script\\effect\\debuff\\posiondebuffso.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D27F7872-1545-1858-2DA5-037B358BF2D4}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\effect\\debuff\\posiondebuffso.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D27F7872-1545-1858-2DA5-037B358BF2D4}|Assembly-CSharp.csproj|W:\\unity\\unity project\\PokemonBattleSystem\\assets\\script\\effect\\buff\\attackbuffso.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D27F7872-1545-1858-2DA5-037B358BF2D4}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\effect\\buff\\attackbuffso.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D27F7872-1545-1858-2DA5-037B358BF2D4}|Assembly-CSharp.csproj|W:\\unity\\unity project\\PokemonBattleSystem\\assets\\script\\scriptable object\\eventso\\stringeventso.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D27F7872-1545-1858-2DA5-037B358BF2D4}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\scriptable object\\eventso\\stringeventso.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D27F7872-1545-1858-2DA5-037B358BF2D4}|Assembly-CSharp.csproj|W:\\unity\\unity project\\PokemonBattleSystem\\assets\\script\\tools\\singleton.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D27F7872-1545-1858-2DA5-037B358BF2D4}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\tools\\singleton.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 39,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "BattleMessageText.cs",
+              "DocumentMoniker": "W:\\unity\\unity project\\PokemonBattleSystem\\Assets\\Script\\Tools\\BattleMessageText.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\Tools\\BattleMessageText.cs",
+              "ToolTip": "W:\\unity\\unity project\\PokemonBattleSystem\\Assets\\Script\\Tools\\BattleMessageText.cs",
+              "RelativeToolTip": "Assets\\Script\\Tools\\BattleMessageText.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAACgAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-27T04:41:18.635Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Enums.cs",
+              "DocumentMoniker": "W:\\unity\\unity project\\PokemonBattleSystem\\Assets\\Script\\Tools\\Enums.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\Tools\\Enums.cs",
+              "ToolTip": "W:\\unity\\unity project\\PokemonBattleSystem\\Assets\\Script\\Tools\\Enums.cs",
+              "RelativeToolTip": "Assets\\Script\\Tools\\Enums.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAiwBAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T11:45:12.537Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "NormalAttack.cs",
+              "DocumentMoniker": "W:\\unity\\unity project\\PokemonBattleSystem\\Assets\\Script\\SkillList\\ActiveSkill\\NormalAttack.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\SkillList\\ActiveSkill\\NormalAttack.cs",
+              "ToolTip": "W:\\unity\\unity project\\PokemonBattleSystem\\Assets\\Script\\SkillList\\ActiveSkill\\NormalAttack.cs",
+              "RelativeToolTip": "Assets\\Script\\SkillList\\ActiveSkill\\NormalAttack.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAsAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-28T04:12:35.952Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "StrikeBackAttack.cs",
+              "DocumentMoniker": "W:\\unity\\unity project\\PokemonBattleSystem\\Assets\\Script\\SkillList\\ActiveSkill\\StrikeBackAttack.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\SkillList\\ActiveSkill\\StrikeBackAttack.cs",
+              "ToolTip": "W:\\unity\\unity project\\PokemonBattleSystem\\Assets\\Script\\SkillList\\ActiveSkill\\StrikeBackAttack.cs",
+              "RelativeToolTip": "Assets\\Script\\SkillList\\ActiveSkill\\StrikeBackAttack.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAmwBQAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-28T04:12:37.296Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "StrikeBack.cs",
+              "DocumentMoniker": "W:\\unity\\unity project\\PokemonBattleSystem\\Assets\\Script\\SkillList\\PassiveSkill\\StrikeBack.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\SkillList\\PassiveSkill\\StrikeBack.cs",
+              "ToolTip": "W:\\unity\\unity project\\PokemonBattleSystem\\Assets\\Script\\SkillList\\PassiveSkill\\StrikeBack.cs",
+              "RelativeToolTip": "Assets\\Script\\SkillList\\PassiveSkill\\StrikeBack.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAABjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-16T12:51:03.255Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Character.cs",
+              "DocumentMoniker": "W:\\unity\\unity project\\PokemonBattleSystem\\Assets\\Script\\Character\\Character.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\Character\\Character.cs",
+              "ToolTip": "W:\\unity\\unity project\\PokemonBattleSystem\\Assets\\Script\\Character\\Character.cs",
+              "RelativeToolTip": "Assets\\Script\\Character\\Character.cs",
+              "ViewState": "AgIAAJwAAAAAAAAAAAAcwKsAAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-01T13:17:50.786Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "FirstAttackAndClearDebuff.cs",
+              "DocumentMoniker": "W:\\unity\\unity project\\PokemonBattleSystem\\Assets\\Script\\SkillList\\ActiveSkill\\FirstAttackAndClearDebuff.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\SkillList\\ActiveSkill\\FirstAttackAndClearDebuff.cs",
+              "ToolTip": "W:\\unity\\unity project\\PokemonBattleSystem\\Assets\\Script\\SkillList\\ActiveSkill\\FirstAttackAndClearDebuff.cs",
+              "RelativeToolTip": "Assets\\Script\\SkillList\\ActiveSkill\\FirstAttackAndClearDebuff.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAiwA8AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-25T11:49:37.347Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "BattleUIManager.cs",
+              "DocumentMoniker": "W:\\unity\\unity project\\PokemonBattleSystem\\Assets\\Script\\Manager\\BattleUIManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\Manager\\BattleUIManager.cs",
+              "ToolTip": "W:\\unity\\unity project\\PokemonBattleSystem\\Assets\\Script\\Manager\\BattleUIManager.cs",
+              "RelativeToolTip": "Assets\\Script\\Manager\\BattleUIManager.cs",
+              "ViewState": "AgIAADUAAAAAAAAAAAAuwD4AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T11:51:18.683Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ScrollBattleLogText.cs",
+              "DocumentMoniker": "W:\\unity\\unity project\\PokemonBattleSystem\\Assets\\Script\\ui\\ScrollBattleLogText.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\ui\\ScrollBattleLogText.cs",
+              "ToolTip": "W:\\unity\\unity project\\PokemonBattleSystem\\Assets\\Script\\ui\\ScrollBattleLogText.cs",
+              "RelativeToolTip": "Assets\\Script\\ui\\ScrollBattleLogText.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAAAsAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-20T06:39:01.678Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "EventTextUI.cs",
+              "DocumentMoniker": "W:\\unity\\unity project\\PokemonBattleSystem\\Assets\\Script\\ui\\EventTextUI.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\ui\\EventTextUI.cs",
+              "ToolTip": "W:\\unity\\unity project\\PokemonBattleSystem\\Assets\\Script\\ui\\EventTextUI.cs",
+              "RelativeToolTip": "Assets\\Script\\ui\\EventTextUI.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAowDEAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T11:56:09.935Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "SetTextLocales.cs",
+              "DocumentMoniker": "W:\\unity\\unity project\\PokemonBattleSystem\\Assets\\Script\\ui\\Local Text\\SetTextLocales.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\ui\\Local Text\\SetTextLocales.cs",
+              "ToolTip": "W:\\unity\\unity project\\PokemonBattleSystem\\Assets\\Script\\ui\\Local Text\\SetTextLocales.cs",
+              "RelativeToolTip": "Assets\\Script\\ui\\Local Text\\SetTextLocales.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-25T07:52:19.346Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "PlayerUIButton.cs",
+              "DocumentMoniker": "W:\\unity\\unity project\\PokemonBattleSystem\\Assets\\Script\\ui\\PlayerUIButton.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\ui\\PlayerUIButton.cs",
+              "ToolTip": "W:\\unity\\unity project\\PokemonBattleSystem\\Assets\\Script\\ui\\PlayerUIButton.cs",
+              "RelativeToolTip": "Assets\\Script\\ui\\PlayerUIButton.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-20T07:05:51.767Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "StoreDamageAndStrikeBack.cs",
+              "DocumentMoniker": "W:\\unity\\unity project\\PokemonBattleSystem\\Assets\\Script\\SkillList\\ActiveSkill\\StoreDamageAndStrikeBack.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\SkillList\\ActiveSkill\\StoreDamageAndStrikeBack.cs",
+              "ToolTip": "W:\\unity\\unity project\\PokemonBattleSystem\\Assets\\Script\\SkillList\\ActiveSkill\\StoreDamageAndStrikeBack.cs",
+              "RelativeToolTip": "Assets\\Script\\SkillList\\ActiveSkill\\StoreDamageAndStrikeBack.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAQwBsAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-14T12:36:14.058Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "BasePassiveSkillSO.cs",
+              "DocumentMoniker": "W:\\unity\\unity project\\PokemonBattleSystem\\Assets\\Script\\SkillList\\BasePassiveSkillSO.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\SkillList\\BasePassiveSkillSO.cs",
+              "ToolTip": "W:\\unity\\unity project\\PokemonBattleSystem\\Assets\\Script\\SkillList\\BasePassiveSkillSO.cs",
+              "RelativeToolTip": "Assets\\Script\\SkillList\\BasePassiveSkillSO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-15T07:54:49.324Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "BaseEffectSO.cs",
+              "DocumentMoniker": "W:\\unity\\unity project\\PokemonBattleSystem\\Assets\\Script\\Effect\\BaseEffectSO.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\Effect\\BaseEffectSO.cs",
+              "ToolTip": "W:\\unity\\unity project\\PokemonBattleSystem\\Assets\\Script\\Effect\\BaseEffectSO.cs",
+              "RelativeToolTip": "Assets\\Script\\Effect\\BaseEffectSO.cs",
+              "ViewState": "AgIAACwAAAAAAAAAAAAIwGcAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-28T04:02:13.445Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "BattleManager.cs",
+              "DocumentMoniker": "W:\\unity\\unity project\\PokemonBattleSystem\\Assets\\Script\\Manager\\BattleManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\Manager\\BattleManager.cs",
+              "ToolTip": "W:\\unity\\unity project\\PokemonBattleSystem\\Assets\\Script\\Manager\\BattleManager.cs",
+              "RelativeToolTip": "Assets\\Script\\Manager\\BattleManager.cs",
+              "ViewState": "AgIAADsAAAAAAAAAAAAIwE8AAACAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T11:54:51.263Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "GameMenuUIManager.cs",
+              "DocumentMoniker": "W:\\unity\\unity project\\PokemonBattleSystem\\Assets\\Script\\Manager\\GameMenuUIManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\Manager\\GameMenuUIManager.cs",
+              "ToolTip": "W:\\unity\\unity project\\PokemonBattleSystem\\Assets\\Script\\Manager\\GameMenuUIManager.cs",
+              "RelativeToolTip": "Assets\\Script\\Manager\\GameMenuUIManager.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAgAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-16T10:27:17.707Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "SetupManager.cs",
+              "DocumentMoniker": "W:\\unity\\unity project\\PokemonBattleSystem\\Assets\\Script\\Manager\\SetupManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\Manager\\SetupManager.cs",
+              "ToolTip": "W:\\unity\\unity project\\PokemonBattleSystem\\Assets\\Script\\Manager\\SetupManager.cs",
+              "RelativeToolTip": "Assets\\Script\\Manager\\SetupManager.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAEQAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-16T08:28:49.582Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "CharSelectDropdownManager.cs",
+              "DocumentMoniker": "W:\\unity\\unity project\\PokemonBattleSystem\\Assets\\Script\\Manager\\CharSelectDropdownManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\Manager\\CharSelectDropdownManager.cs",
+              "ToolTip": "W:\\unity\\unity project\\PokemonBattleSystem\\Assets\\Script\\Manager\\CharSelectDropdownManager.cs",
+              "RelativeToolTip": "Assets\\Script\\Manager\\CharSelectDropdownManager.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAowDMAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-16T07:31:49.559Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "GameProcessManager.cs",
+              "DocumentMoniker": "W:\\unity\\unity project\\PokemonBattleSystem\\Assets\\Script\\Manager\\GameProcessManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\Manager\\GameProcessManager.cs",
+              "ToolTip": "W:\\unity\\unity project\\PokemonBattleSystem\\Assets\\Script\\Manager\\GameProcessManager.cs",
+              "RelativeToolTip": "Assets\\Script\\Manager\\GameProcessManager.cs",
+              "ViewState": "AgIAAC4AAAAAAAAAAAAgwDUAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T11:55:35.764Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "EmptyCharacterTempleteSO.cs",
+              "DocumentMoniker": "W:\\unity\\unity project\\PokemonBattleSystem\\Assets\\Script\\Scriptable Object\\EmptyCharacterTempleteSO.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\Scriptable Object\\EmptyCharacterTempleteSO.cs",
+              "ToolTip": "W:\\unity\\unity project\\PokemonBattleSystem\\Assets\\Script\\Scriptable Object\\EmptyCharacterTempleteSO.cs",
+              "RelativeToolTip": "Assets\\Script\\Scriptable Object\\EmptyCharacterTempleteSO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-16T07:01:29.031Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "CharacterRegistryList.cs",
+              "DocumentMoniker": "W:\\unity\\unity project\\PokemonBattleSystem\\Assets\\Script\\Scriptable Object\\CharacterRegistryList.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\Scriptable Object\\CharacterRegistryList.cs",
+              "ToolTip": "W:\\unity\\unity project\\PokemonBattleSystem\\Assets\\Script\\Scriptable Object\\CharacterRegistryList.cs",
+              "RelativeToolTip": "Assets\\Script\\Scriptable Object\\CharacterRegistryList.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAgAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-16T06:40:36.764Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "CharacterStateBar.cs",
+              "DocumentMoniker": "W:\\unity\\unity project\\PokemonBattleSystem\\Assets\\Script\\ui\\CharacterStateBar.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\ui\\CharacterStateBar.cs",
+              "ToolTip": "W:\\unity\\unity project\\PokemonBattleSystem\\Assets\\Script\\ui\\CharacterStateBar.cs",
+              "RelativeToolTip": "Assets\\Script\\ui\\CharacterStateBar.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAAADAAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T11:54:15.141Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "ChargingEffectSO.cs",
+              "DocumentMoniker": "W:\\unity\\unity project\\PokemonBattleSystem\\Assets\\Script\\Effect\\SkillEffect\\ChargingEffectSO.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\Effect\\SkillEffect\\ChargingEffectSO.cs",
+              "ToolTip": "W:\\unity\\unity project\\PokemonBattleSystem\\Assets\\Script\\Effect\\SkillEffect\\ChargingEffectSO.cs",
+              "RelativeToolTip": "Assets\\Script\\Effect\\SkillEffect\\ChargingEffectSO.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAQwBYAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-14T13:20:16.907Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "SkillStunOrShield.cs",
+              "DocumentMoniker": "W:\\unity\\unity project\\PokemonBattleSystem\\Assets\\Script\\SkillList\\PassiveSkill\\SkillStunOrShield.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\SkillList\\PassiveSkill\\SkillStunOrShield.cs",
+              "ToolTip": "W:\\unity\\unity project\\PokemonBattleSystem\\Assets\\Script\\SkillList\\PassiveSkill\\SkillStunOrShield.cs",
+              "RelativeToolTip": "Assets\\Script\\SkillList\\PassiveSkill\\SkillStunOrShield.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAByAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T08:37:56.683Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "NormalHurtBuff.cs",
+              "DocumentMoniker": "W:\\unity\\unity project\\PokemonBattleSystem\\Assets\\Script\\SkillList\\PassiveSkill\\NormalHurtBuff.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\SkillList\\PassiveSkill\\NormalHurtBuff.cs",
+              "ToolTip": "W:\\unity\\unity project\\PokemonBattleSystem\\Assets\\Script\\SkillList\\PassiveSkill\\NormalHurtBuff.cs",
+              "RelativeToolTip": "Assets\\Script\\SkillList\\PassiveSkill\\NormalHurtBuff.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-28T05:07:10.083Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "EffectUIManager.cs",
+              "DocumentMoniker": "W:\\unity\\unity project\\PokemonBattleSystem\\Assets\\Script\\Manager\\EffectUIManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\Manager\\EffectUIManager.cs",
+              "ToolTip": "W:\\unity\\unity project\\PokemonBattleSystem\\Assets\\Script\\Manager\\EffectUIManager.cs",
+              "RelativeToolTip": "Assets\\Script\\Manager\\EffectUIManager.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAQwB8AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-29T10:16:04.443Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "BloodBurn.cs",
+              "DocumentMoniker": "W:\\unity\\unity project\\PokemonBattleSystem\\Assets\\Script\\SkillList\\PassiveSkill\\BloodBurn.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\SkillList\\PassiveSkill\\BloodBurn.cs",
+              "ToolTip": "W:\\unity\\unity project\\PokemonBattleSystem\\Assets\\Script\\SkillList\\PassiveSkill\\BloodBurn.cs",
+              "RelativeToolTip": "Assets\\Script\\SkillList\\PassiveSkill\\BloodBurn.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-28T04:12:38.464Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "BloodAttack.cs",
+              "DocumentMoniker": "W:\\unity\\unity project\\PokemonBattleSystem\\Assets\\Script\\SkillList\\ActiveSkill\\BloodAttack.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\SkillList\\ActiveSkill\\BloodAttack.cs",
+              "ToolTip": "W:\\unity\\unity project\\PokemonBattleSystem\\Assets\\Script\\SkillList\\ActiveSkill\\BloodAttack.cs",
+              "RelativeToolTip": "Assets\\Script\\SkillList\\ActiveSkill\\BloodAttack.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAACAAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-28T04:12:31.175Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "StunDebuffSO.cs",
+              "DocumentMoniker": "W:\\unity\\unity project\\PokemonBattleSystem\\Assets\\Script\\Effect\\Debuff\\StunDebuffSO.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\Effect\\Debuff\\StunDebuffSO.cs",
+              "ToolTip": "W:\\unity\\unity project\\PokemonBattleSystem\\Assets\\Script\\Effect\\Debuff\\StunDebuffSO.cs",
+              "RelativeToolTip": "Assets\\Script\\Effect\\Debuff\\StunDebuffSO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T07:12:55.077Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "AttackAndBuffAndHeal.cs",
+              "DocumentMoniker": "W:\\unity\\unity project\\PokemonBattleSystem\\Assets\\Script\\SkillList\\ActiveSkill\\AttackAndBuffAndHeal.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\SkillList\\ActiveSkill\\AttackAndBuffAndHeal.cs",
+              "ToolTip": "W:\\unity\\unity project\\PokemonBattleSystem\\Assets\\Script\\SkillList\\ActiveSkill\\AttackAndBuffAndHeal.cs",
+              "RelativeToolTip": "Assets\\Script\\SkillList\\ActiveSkill\\AttackAndBuffAndHeal.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-08T13:40:40.413Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "DefenseBuffSO.cs",
+              "DocumentMoniker": "W:\\unity\\unity project\\PokemonBattleSystem\\Assets\\Script\\Effect\\buff\\DefenseBuffSO.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\Effect\\buff\\DefenseBuffSO.cs",
+              "ToolTip": "W:\\unity\\unity project\\PokemonBattleSystem\\Assets\\Script\\Effect\\buff\\DefenseBuffSO.cs",
+              "RelativeToolTip": "Assets\\Script\\Effect\\buff\\DefenseBuffSO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAABoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-28T07:50:53.871Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "AttackBuffSO.cs",
+              "DocumentMoniker": "W:\\unity\\unity project\\PokemonBattleSystem\\Assets\\Script\\Effect\\buff\\AttackBuffSO.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\Effect\\buff\\AttackBuffSO.cs",
+              "ToolTip": "W:\\unity\\unity project\\PokemonBattleSystem\\Assets\\Script\\Effect\\buff\\AttackBuffSO.cs",
+              "RelativeToolTip": "Assets\\Script\\Effect\\buff\\AttackBuffSO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAABoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-31T12:25:23.763Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "IPass.cs",
+              "DocumentMoniker": "W:\\unity\\unity project\\PokemonBattleSystem\\Assets\\Script\\Tools\\IPass.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\Tools\\IPass.cs",
+              "ToolTip": "W:\\unity\\unity project\\PokemonBattleSystem\\Assets\\Script\\Tools\\IPass.cs",
+              "RelativeToolTip": "Assets\\Script\\Tools\\IPass.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-08T11:59:47.165Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "CharacterEventSO.cs",
+              "DocumentMoniker": "W:\\unity\\unity project\\PokemonBattleSystem\\Assets\\Script\\Scriptable Object\\EventSO\\CharacterEventSO.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\Scriptable Object\\EventSO\\CharacterEventSO.cs",
+              "ToolTip": "W:\\unity\\unity project\\PokemonBattleSystem\\Assets\\Script\\Scriptable Object\\EventSO\\CharacterEventSO.cs",
+              "RelativeToolTip": "Assets\\Script\\Scriptable Object\\EventSO\\CharacterEventSO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwA0AAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T11:44:14.921Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "SkillSelect.cs",
+              "DocumentMoniker": "W:\\unity\\unity project\\PokemonBattleSystem\\Assets\\Script\\Character\\SkillSelect.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\Character\\SkillSelect.cs",
+              "ToolTip": "W:\\unity\\unity project\\PokemonBattleSystem\\Assets\\Script\\Character\\SkillSelect.cs",
+              "RelativeToolTip": "Assets\\Script\\Character\\SkillSelect.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T11:53:23.042Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "PosionDebuffSO.cs",
+              "DocumentMoniker": "W:\\unity\\unity project\\PokemonBattleSystem\\Assets\\Script\\Effect\\Debuff\\PosionDebuffSO.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\Effect\\Debuff\\PosionDebuffSO.cs",
+              "ToolTip": "W:\\unity\\unity project\\PokemonBattleSystem\\Assets\\Script\\Effect\\Debuff\\PosionDebuffSO.cs",
+              "RelativeToolTip": "Assets\\Script\\Effect\\Debuff\\PosionDebuffSO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T05:31:04.047Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "EffectIconUI.cs",
+              "DocumentMoniker": "W:\\unity\\unity project\\PokemonBattleSystem\\Assets\\Script\\ui\\EffectIconUI.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\ui\\EffectIconUI.cs",
+              "ToolTip": "W:\\unity\\unity project\\PokemonBattleSystem\\Assets\\Script\\ui\\EffectIconUI.cs",
+              "RelativeToolTip": "Assets\\Script\\ui\\EffectIconUI.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAEwB8AAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-29T09:54:50.632Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "BaseActiveSkillSO.cs",
+              "DocumentMoniker": "W:\\unity\\unity project\\PokemonBattleSystem\\Assets\\Script\\SkillList\\BaseActiveSkillSO.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\SkillList\\BaseActiveSkillSO.cs",
+              "ToolTip": "W:\\unity\\unity project\\PokemonBattleSystem\\Assets\\Script\\SkillList\\BaseActiveSkillSO.cs",
+              "RelativeToolTip": "Assets\\Script\\SkillList\\BaseActiveSkillSO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAgAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-08T09:45:41.415Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DamageResistance.cs",
+              "DocumentMoniker": "W:\\unity\\unity project\\PokemonBattleSystem\\Assets\\Script\\SkillList\\PassiveSkill\\DamageResistance.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\SkillList\\PassiveSkill\\DamageResistance.cs",
+              "ToolTip": "W:\\unity\\unity project\\PokemonBattleSystem\\Assets\\Script\\SkillList\\PassiveSkill\\DamageResistance.cs",
+              "RelativeToolTip": "Assets\\Script\\SkillList\\PassiveSkill\\DamageResistance.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAABhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-28T04:12:39.806Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "SignArrowManager.cs",
+              "DocumentMoniker": "W:\\unity\\unity project\\PokemonBattleSystem\\Assets\\Script\\ui\\SignArrowManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\ui\\SignArrowManager.cs",
+              "ToolTip": "W:\\unity\\unity project\\PokemonBattleSystem\\Assets\\Script\\ui\\SignArrowManager.cs",
+              "RelativeToolTip": "Assets\\Script\\ui\\SignArrowManager.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAQwBQAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-03T14:22:17.386Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CharacterSO.cs",
+              "DocumentMoniker": "W:\\unity\\unity project\\PokemonBattleSystem\\Assets\\Script\\Scriptable Object\\DataSO\\CharacterSO.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\Scriptable Object\\DataSO\\CharacterSO.cs",
+              "ToolTip": "W:\\unity\\unity project\\PokemonBattleSystem\\Assets\\Script\\Scriptable Object\\DataSO\\CharacterSO.cs",
+              "RelativeToolTip": "Assets\\Script\\Scriptable Object\\DataSO\\CharacterSO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAYAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T11:41:15.981Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "Singleton.cs",
+              "DocumentMoniker": "W:\\unity\\unity project\\PokemonBattleSystem\\Assets\\Script\\Tools\\Singleton.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\Tools\\Singleton.cs",
+              "ToolTip": "W:\\unity\\unity project\\PokemonBattleSystem\\Assets\\Script\\Tools\\Singleton.cs",
+              "RelativeToolTip": "Assets\\Script\\Tools\\Singleton.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T11:49:03.281Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "VoidEventSO.cs",
+              "DocumentMoniker": "W:\\unity\\unity project\\PokemonBattleSystem\\Assets\\Script\\Scriptable Object\\EventSO\\VoidEventSO.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\Scriptable Object\\EventSO\\VoidEventSO.cs",
+              "ToolTip": "W:\\unity\\unity project\\PokemonBattleSystem\\Assets\\Script\\Scriptable Object\\EventSO\\VoidEventSO.cs",
+              "RelativeToolTip": "Assets\\Script\\Scriptable Object\\EventSO\\VoidEventSO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAsAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T11:43:35.066Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "StringEventSO.cs",
+              "DocumentMoniker": "W:\\unity\\unity project\\PokemonBattleSystem\\Assets\\Script\\Scriptable Object\\EventSO\\StringEventSO.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\Scriptable Object\\EventSO\\StringEventSO.cs",
+              "ToolTip": "W:\\unity\\unity project\\PokemonBattleSystem\\Assets\\Script\\Scriptable Object\\EventSO\\StringEventSO.cs",
+              "RelativeToolTip": "Assets\\Script\\Scriptable Object\\EventSO\\StringEventSO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T11:42:44.121Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
